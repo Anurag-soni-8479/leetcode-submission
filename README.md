@@ -6,10 +6,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1287-element-appearing-more-than-25-in-sorted-array](https://github.com/Anurag-soni-8479/leetcode-submission/tree/master/1287-element-appearing-more-than-25-in-sorted-array) |
 | [3663-find-the-least-frequent-digit](https://github.com/Anurag-soni-8479/leetcode-submission/tree/master/3663-find-the-least-frequent-digit) |
+| [3843-first-element-with-unique-frequency](https://github.com/Anurag-soni-8479/leetcode-submission/tree/master/3843-first-element-with-unique-frequency) |
 ## Hash Table
 |  |
 | ------- |
 | [3663-find-the-least-frequent-digit](https://github.com/Anurag-soni-8479/leetcode-submission/tree/master/3663-find-the-least-frequent-digit) |
+| [3843-first-element-with-unique-frequency](https://github.com/Anurag-soni-8479/leetcode-submission/tree/master/3843-first-element-with-unique-frequency) |
 ## Math
 |  |
 | ------- |
@@ -18,4 +20,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3663-find-the-least-frequent-digit](https://github.com/Anurag-soni-8479/leetcode-submission/tree/master/3663-find-the-least-frequent-digit) |
+| [3843-first-element-with-unique-frequency](https://github.com/Anurag-soni-8479/leetcode-submission/tree/master/3843-first-element-with-unique-frequency) |
 <!---LeetCode Topics End-->
