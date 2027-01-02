@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Anurag-soni-8479/leetcode-submission/tree/master/1796-second-largest-digit-in-a-string) |
 | [3663-find-the-least-frequent-digit](https://github.com/Anurag-soni-8479/leetcode-submission/tree/master/3663-find-the-least-frequent-digit) |
 | [3843-first-element-with-unique-frequency](https://github.com/Anurag-soni-8479/leetcode-submission/tree/master/3843-first-element-with-unique-frequency) |
 ## Math
@@ -26,4 +27,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0540-single-element-in-a-sorted-array](https://github.com/Anurag-soni-8479/leetcode-submission/tree/master/0540-single-element-in-a-sorted-array) |
+## String
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Anurag-soni-8479/leetcode-submission/tree/master/1796-second-largest-digit-in-a-string) |
 <!---LeetCode Topics End-->
